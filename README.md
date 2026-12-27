@@ -2,6 +2,8 @@
 
 A website for a Patna High Court advocate, with an enquiry form and an AI assistant that answers general questions about Indian law in English or Hindi.
 
+**Live site:** [drbidhuranjan.netlify.app](https://drbidhuranjan.netlify.app/)
+
 ## How it works
 
 - **Frontend:** HTML, CSS and JavaScript in `index.html`
