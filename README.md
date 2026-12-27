@@ -18,7 +18,7 @@ A website for an advocate at the Patna High Court, with a chatbot that answers g
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     V[Visitor] --> P[Web page]
     P -->|question| C[Node.js function]
     C -->|API key kept here| O[OpenRouter]
